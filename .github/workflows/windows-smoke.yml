@@ -11,6 +11,8 @@ on:
     branches: [main]
   pull_request:
 
+# Runner note: stays on GitHub-hosted Windows (the self-hosted `build` runner is a Mac); this job
+# exists to exercise the Windows libuv exit path.
 jobs:
   smoke:
     runs-on: windows-latest

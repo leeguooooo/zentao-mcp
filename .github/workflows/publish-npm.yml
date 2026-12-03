@@ -10,6 +10,9 @@ permissions:
   contents: read
   id-token: write
 
+# Runner note: this repo's workflows stay on GitHub-hosted runners even while the others default to
+# the self-hosted `build` Mac (repository variable USE_HOSTED_RUNNERS): npm trusted publishing and
+# --provenance only accept GitHub-hosted runners.
 jobs:
   publish:
     runs-on: ubuntu-latest
